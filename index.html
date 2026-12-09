@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Gingerbread Village</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<canvas id="snow"></canvas>
+
+<header>
+  <h1>🍪 Gingerbread Village</h1>
+  <p class="sub">Click a house to light it up. Collect candy. Don't eat the roof.</p>
+  <div class="hud">
+    <span id="candy">🍬 0</span>
+    <span id="lit">🏠 0 / 5 lit</span>
+    <button id="bake" disabled>🎁 Decorate the tree</button>
+  </div>
+</header>
+
+<main class="ground">
+  <section class="village" id="village" aria-label="Gingerbread village">
+
+    <figure class="house" data-name="The Gumdrop Cottage" tabindex="0" role="button" aria-label="Gumdrop Cottage">
+      <div class="roof"></div>
+      <div class="body">
+        <div class="window"></div>
+        <div class="door"></div>
+        <div class="window"></div>
+      </div>
+      <figcaption>The Gumdrop Cottage</figcaption>
+    </figure>
+
+    <figure class="house tall" data-name="Peppermint Chapel" tabindex="0" role="button" aria-label="Peppermint Chapel">
+      <div class="spire"></div>
+      <div class="roof"></div>
+      <div class="body">
+        <div class="window round"></div>
+        <div class="door arch"></div>
+      </div>
+      <figcaption>Peppermint Chapel</figcaption>
+    </figure>
+
+    <figure class="house wide" data-name="The Sugarplum Bakery" tabindex="0" role="button" aria-label="Sugarplum Bakery">
+      <div class="roof"></div>
+      <div class="body">
+        <div class="window"></div>
+        <div class="door"></div>
+        <div class="window"></div>
+        <div class="window"></div>
+      </div>
+      <figcaption>The Sugarplum Bakery</figcaption>
+    </figure>
+
+    <figure class="house" data-name="Frosting Forge" tabindex="0" role="button" aria-label="Frosting Forge">
+      <div class="roof"></div>
+      <div class="body">
+        <div class="window"></div>
+        <div class="door"></div>
+      </div>
+      <figcaption>Frosting Forge</figcaption>
+    </figure>
+
+    <figure class="house small" data-name="Tiny Taffy Shed" tabindex="0" role="button" aria-label="Tiny Taffy Shed">
+      <div class="roof"></div>
+      <div class="body">
+        <div class="window"></div>
+      </div>
+      <figcaption>Tiny Taffy Shed</figcaption>
+    </figure>
+
+    <div class="tree" id="tree" aria-label="Candy tree">
+      <div class="tree-top"></div>
+    </div>
+
+    <div class="ginger" id="ginger" aria-hidden="true">
+      <div class="head"></div>
+      <div class="arms"></div>
+      <div class="legs"></div>
+    </div>
+  </section>
+</main>
+
+<div id="toast" class="toast" role="status"></div>
+<footer>Baked with parallel agents · Workstreams-style · No gingerbread was harmed</footer>
+
+<script src="village.js"></script>
+</body>
+</html>
